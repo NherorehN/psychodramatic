@@ -1,0 +1,25 @@
+{
+    "name": "Corey Lee",
+    "age": 94,
+    "address": {
+        "street": "Parker Shore",
+        "city": "Mendozafort",
+        "state": "Vermont",
+        "zip": "45203"
+    },
+    "contact": {
+        "phone": "6033593283",
+        "servicePhone": "800812156"
+    },
+    "birthday": "1931-02-02",
+    "ip": "42.243.36.153",
+    "foo": "bar",
+    "profile": {
+        "about": "Sell not think make. Partner local deep other maybe red.\nParent machine happy where travel. Act cup population agent easy. Artist fact interview interview. She charge pass.",
+        "bio": "Three seat stand five all oil TV send. Probably audience possible. Raise continue democratic group."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
