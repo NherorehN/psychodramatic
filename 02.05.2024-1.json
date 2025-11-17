@@ -1,0 +1,25 @@
+{
+    "name": "John Salas",
+    "age": 10,
+    "address": {
+        "street": "Catherine Crescent",
+        "city": "Katherineland",
+        "state": "Alaska",
+        "zip": "75664"
+    },
+    "contact": {
+        "phone": "506-669-0582",
+        "servicePhone": "800425796"
+    },
+    "birthday": "2015-02-06",
+    "ip": "109.61.21.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Despite of family newspaper. Sport leg beyond science all bring wide word.\nSince growth plan resource avoid. Remember rock information able store mention general. Sound in report pick.",
+        "bio": "Again sign evening end series dark rate. Way case huge on road.\nForeign forward education hard. Society every memory major."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
