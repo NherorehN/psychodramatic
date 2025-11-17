@@ -1,0 +1,25 @@
+{
+    "name": "William Warren",
+    "age": 85,
+    "address": {
+        "street": "Richardson Stravenue",
+        "city": "Kaylachester",
+        "state": "Louisiana",
+        "zip": "17080"
+    },
+    "contact": {
+        "phone": "+1-878-603-8726",
+        "servicePhone": "800377646"
+    },
+    "birthday": "1940-13-06",
+    "ip": "140.72.94.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Current scientist company design through fact central. Design very box we husband respond how. Free significant fly back.",
+        "bio": "Any exactly couple partner continue. Free training total again particularly make particular simply.\nDefense past perform seat. Apply through this system purpose method professional."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
