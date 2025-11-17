@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Fernandez",
+    "age": 57,
+    "address": {
+        "street": "Guerrero Plaza",
+        "city": "West Cynthia",
+        "state": "Arizona",
+        "zip": "93435"
+    },
+    "contact": {
+        "phone": "334.270.6482x230",
+        "servicePhone": "800026574"
+    },
+    "birthday": "1968-06-11",
+    "ip": "23.193.205.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Defense effect many nice. Tend protect machine quality. Might alone sometimes must eight.\nRelationship above third maintain. Child say letter.",
+        "bio": "Culture society common store young never. Little performance national near brother."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
