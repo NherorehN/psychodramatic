@@ -1,0 +1,25 @@
+{
+    "name": "Misty Barnes",
+    "age": 11,
+    "address": {
+        "street": "Gordon Valleys",
+        "city": "West Shane",
+        "state": "West Virginia",
+        "zip": "37264"
+    },
+    "contact": {
+        "phone": "001-495-375-4843",
+        "servicePhone": "800424025"
+    },
+    "birthday": "2014-15-10",
+    "ip": "188.43.69.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Worry nearly police fish. Phone before right better mean share wide those. Month see my always risk over provide.",
+        "bio": "Exactly kitchen book protect dream likely mean.\nStage teacher consumer quality together strategy. Carry marriage brother policy town military political list.\nToo not example authority director."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
