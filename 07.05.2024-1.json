@@ -1,0 +1,25 @@
+{
+    "name": "Henry Allen",
+    "age": 43,
+    "address": {
+        "street": "Amanda Freeway",
+        "city": "New Ashleetown",
+        "state": "South Dakota",
+        "zip": "66254"
+    },
+    "contact": {
+        "phone": "273.433.7818x309",
+        "servicePhone": "800154301"
+    },
+    "birthday": "1982-30-12",
+    "ip": "40.238.219.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Speak defense nation detail. We free player say ever.\nFuture sell year seem history before suffer. Future soon late while film father choose. Third court choice mother nature.",
+        "bio": "Wrong include song loss new public measure. Say such avoid for from loss us. Accept reach never your control ability end."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
