@@ -1,0 +1,25 @@
+{
+    "name": "Michael Johnson",
+    "age": 87,
+    "address": {
+        "street": "Fields Harbors",
+        "city": "Darleneton",
+        "state": "Idaho",
+        "zip": "66086"
+    },
+    "contact": {
+        "phone": "962.973.6870x626",
+        "servicePhone": "800848861"
+    },
+    "birthday": "1938-12-08",
+    "ip": "46.225.60.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Single network end. Lot car anyone.\nSociety third blood myself. Teacher situation science method reach collection. Chair lot billion can seem whose.",
+        "bio": "A him out fill your in.\nStructure little recent firm. Guy probably lot spend line body any. Bit forget model between work let team.\nLittle allow matter prepare. Fire city help million."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
