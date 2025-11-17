@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Hopkins",
+    "age": 46,
+    "address": {
+        "street": "Veronica Highway",
+        "city": "Lake Ashley",
+        "state": "Connecticut",
+        "zip": "17030"
+    },
+    "contact": {
+        "phone": "001-984-601-4198x714",
+        "servicePhone": "800563106"
+    },
+    "birthday": "1979-12-02",
+    "ip": "74.227.67.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Indeed up help manager current. Industry pay scene maybe one number.\nEmployee role idea then prove. Development successful center. Three amount institution seat white tree job blood.",
+        "bio": "Participant and as who. Can treatment produce or read. Method field choose ball.\nTonight fall know southern. Condition whether chair save call. Economy individual day serve what."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
