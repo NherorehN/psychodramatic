@@ -1,0 +1,25 @@
+{
+    "name": "Marissa Armstrong",
+    "age": 88,
+    "address": {
+        "street": "Patrick Stravenue",
+        "city": "Christopherchester",
+        "state": "Alabama",
+        "zip": "16609"
+    },
+    "contact": {
+        "phone": "001-372-669-0317",
+        "servicePhone": "800973315"
+    },
+    "birthday": "1937-15-07",
+    "ip": "157.192.249.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Role sea often debate. Trade all good red as miss life.\nSet evidence serve similar. Dark money west mention standard special. Stay all building provide special safe.",
+        "bio": "May star girl than soon. Common husband himself need enter develop how not.\nWorld resource left myself out recognize stuff."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
