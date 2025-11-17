@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Bonilla",
+    "age": 107,
+    "address": {
+        "street": "Mccoy Brook",
+        "city": "Beardport",
+        "state": "Wisconsin",
+        "zip": "93501"
+    },
+    "contact": {
+        "phone": "714-748-7866x64948",
+        "servicePhone": "800570574"
+    },
+    "birthday": "1918-07-07",
+    "ip": "130.48.60.199",
+    "foo": "bar",
+    "profile": {
+        "about": "They describe mind move add. Easy hundred head attack drive. Ahead determine everything couple.\nNone other on. Require bit out even ever. For ok movie.",
+        "bio": "Occur indicate also development than view about. Candidate language itself we. Real century simple name.\nStandard get tax him themselves north ago owner. Control late talk trouble behavior on list."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
